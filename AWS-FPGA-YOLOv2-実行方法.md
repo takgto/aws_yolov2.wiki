@@ -12,23 +12,50 @@ VSCodeの左下の青いマーク![unnamed](https://github.com/takgto/utokyo-chi
 
 ![image](https://github.com/yutyan0119/utokyo-chipathon2023/assets/78634880/acd1aaa8-7504-4b53-bfc2-11a7925e308b)
 
-ホストに接続する、を押します。
-## 1. ターミナルを起動する
+ホストに接続する、を押します。  
+
+## 2. SSH構成ファイルを編集する
+1番下のSSHホストを構成する...を押します。  SSH構成ファイルがいくつか出てくるので、1番上のものを選択します。SSH構成ファイルに以下のように追加します。既にKV260がある場合は違う部分を修正してください。  
+  
+![VSCode](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/8261d76f-0c53-4abe-8213-dd0550624f2d)
+```bash
+ Host AWS
+    HostName (提供のIPアドレス)
+    User ubuntu
+    Port 22
+    IdentityFile C:\Users\kurodadlab001\.ssh\agileX-test1.pem
+```
+保存したらさっきと同じように、左下の青色矢印からホストに接続するを押し、AWSを選びます。
+
+「AWS」を選択後、OSの選択が出てきたらLinuxを、パスワードを要求されたらパスワード（root）を入力してください。  
+上記の作業でVSCodeでFPGA上のテキストを編集することができます。
+
+## 3. ターミナルを起動する
 タスクバーかスタートメニューから以下のアイコンをクリックします。  
 ![image](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/5884d8eb-89c6-4039-99f4-0052a23e7a7b)  
 
-vim等でファイル編集ができる方、結果の画像ファイルを自PCに転送する等して確認する方は、以下のコマンドをターミナルに打ち込んでSSH接続してください。  
+以下のコマンドをターミナルに打ち込んでSSH接続してください。  
 
 ```bash
-ssh -i C:\Users\(ユーザ名)\.ssh\agileX-test1.pem ubuntu@(提供のIPアドレス)
+ssh AWS
 ```
 
-VSCodeを使うと、ソースコードファイルをリモート編集したり、画像ファイルを直接確認できます。  
-以下の方法で、ssh/configファイルを編集する方法です。  
+これで、AWS F2インスタンスにSSH接続できました。  
 
-## 1. 
+## 4. ディレクトリ移動
+以下のコマンドをターミナルに打ち込んで、作業ディレクトリに移動します。
 
-## 0. ターミナルを起動する
-タスクバーかスタートメニューから以下のアイコンをクリックします。  
-![image](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/5884d8eb-89c6-4039-99f4-0052a23e7a7b)  
+```bash
+cd ~/fpga_yolo
+```
 
+## 5. Shell scriptの実行
+次のコマンドでAFIのロードとXDMAの設定を行います。なお、あるAFIをロード済みの状態で別のAFIをロードするときは、AFIのアンロードせずに、shell scriptを再実行すれば良いです。  
+
+```bash
+./prep_fpga.sh -s
+```
+
+## 6. 結果の確認
+AFIのロードとXDMAの設定が正常に完了すると、最下行に “FPGA and XDMA setup complete.” と表示されます。  
+**NOTE: Shell scriptはAFIのロードを最大3回再試行します。これは、AFIのロードが失敗することがあるためです。**
