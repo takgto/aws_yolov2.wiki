@@ -15,7 +15,7 @@ VSCodeの左下の青いマーク![unnamed](https://github.com/takgto/utokyo-chi
 ホストに接続する、を押します。  
 
 ## 2. SSH構成ファイルを編集する
-1番下のSSHホストを構成する...を押します。  SSH構成ファイルがいくつか出てくるので、1番上のものを選択します。SSH構成ファイルに以下のように追加します。既にKV260がある場合は違う部分を修正してください。  
+1番下のSSHホストを構成する...を押します。  SSH構成ファイルがいくつか出てくるので、1番上のものを選択します。SSH構成ファイルに以下のように追加します。  
   
 ![VSCode](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/8261d76f-0c53-4abe-8213-dd0550624f2d)
 ```bash
@@ -56,6 +56,15 @@ cd ~/fpga_yolo
 ./prep_fpga.sh -s
 ```
 
-## 6. 結果の確認
 AFIのロードとXDMAの設定が正常に完了すると、最下行に “FPGA and XDMA setup complete.” と表示されます。  
-**NOTE: Shell scriptはAFIのロードを最大3回再試行します。これは、AFIのロードが失敗することがあるためです。**
+NOTE: Shell scriptはAFIのロードを最大3回再試行します。これは、AFIのロードが失敗することがあるためです。  
+
+## 6. YOLOv2の実行
+次のコマンドでプログラムを実行します。  
+
+```bash
+./yolov2_singlethread coco
+```
+
+プログラムの処理がすべて完了すると、最後に`The whole process ended in <execution_time> [s]`と表示されます。<execution_time>には実際に計算にかかった時間が表示されます。  
+
