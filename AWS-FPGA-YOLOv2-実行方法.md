@@ -1,55 +1,62 @@
 AWS F2インスタンスにSSH接続し、接続しているFPGA上でYOLOv2を動作させます。  
 VSCodeを使うと、FPGA上にあるソースコードファイルをリモート編集したり、画像ファイルを直接確認できます。  
+Vim等、他の方法を使いたい場合は適宜読み替えてください。  
 
-## 0. SSHキーを保存する
+## 0. VSCodeを準備する
+Visual Studio Code（VSCode）をインストールし、Remote SSHの拡張機能をインストールします。  
+拡張機能のボタンをクリックし、Remoteと入力。表示された Remote-SSH をインストールします。  
+
+すると、左下に><のようなマーク![unnamed](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/7a881419-d21e-43d6-b892-3bbcd89e6129)が表示されます。  
+
+## 1. SSHキーを保存する
 提供した`agileX-test1.pem`を自PCに保存します。どこでもいいですが、`C:\Users\(ユーザ名)\.ssh\`に置くのがおすすめです。  
 他の場所に保存した場合は`C:\Users\(ユーザ名)\.ssh\agileX-test1.pem`の箇所を自分のファイルパスに読み替えてください。  
 
-## 1. VSCodeを起動する
+## 2. VSCodeを起動する
 タスクバーまたはスタートメニューからVSCode（Visual Studio Code）を立ち上げます。  
 ![スクリーンショット 2024-05-14 175228](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/d38f564a-52ed-4e9e-af23-2d8e09e87d44)  
-VSCodeの左下の青いマーク![unnamed](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/7a881419-d21e-43d6-b892-3bbcd89e6129)をクリックして、以下のような画面を出します。  
+VSCodeの左下のマーク![unnamed](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/7a881419-d21e-43d6-b892-3bbcd89e6129)をクリックして、以下のような画面を出します。  
 
 ![image](https://github.com/yutyan0119/utokyo-chipathon2023/assets/78634880/acd1aaa8-7504-4b53-bfc2-11a7925e308b)
 
 ホストに接続する、を押します。  
 
-## 2. SSH構成ファイルを編集する
+## 3. SSH構成ファイルを編集する
 1番下のSSHホストを構成する...を押します。  SSH構成ファイルがいくつか出てくるので、1番上のものを選択します。SSH構成ファイルに以下のように追加します。  
   
 ![VSCode](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/8261d76f-0c53-4abe-8213-dd0550624f2d)
 ```bash
- Host AWS
+ Host aws
     HostName (提供のIPアドレス)
     User ubuntu
     Port 22
     IdentityFile C:\Users\kurodadlab001\.ssh\agileX-test1.pem
 ```
-保存したらさっきと同じように、左下の青色矢印からホストに接続するを押し、AWSを選びます。
+保存したらさっきと同じように、左下の青色矢印からホストに接続するを押し、awsを選びます。
 
-「AWS」を選択後、OSの選択が出てきたらLinuxを、パスワードを要求されたらパスワード（root）を入力してください。  
+「aws」を選択後、OSの選択が出てきたらLinuxを入力してください。  
 上記の作業でVSCodeでFPGA上のテキストを編集することができます。
 
-## 3. ターミナルを起動する
+## 4. ターミナルを起動する
 タスクバーかスタートメニューから以下のアイコンをクリックします。  
 ![image](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/5884d8eb-89c6-4039-99f4-0052a23e7a7b)  
 
 以下のコマンドをターミナルに打ち込んでSSH接続してください。  
 
 ```bash
-ssh AWS
+ssh aws
 ```
 
 これで、AWS F2インスタンスにSSH接続できました。  
 
-## 4. ディレクトリ移動
+## 5. ディレクトリ移動
 以下のコマンドをターミナルに打ち込んで、作業ディレクトリに移動します。
 
 ```bash
 cd ~/fpga_yolo
 ```
 
-## 5. Shell scriptの実行
+## 6. Shell scriptの実行
 次のコマンドでAFIのロードとXDMAの設定を行います。なお、あるAFIをロード済みの状態で別のAFIをロードするときは、AFIのアンロードせずに、shell scriptを再実行すれば良いです。  
 
 ```bash
@@ -59,7 +66,7 @@ cd ~/fpga_yolo
 AFIのロードとXDMAの設定が正常に完了すると、最下行に “FPGA and XDMA setup complete.” と表示されます。  
 NOTE: Shell scriptはAFIのロードを最大3回再試行します。これは、AFIのロードが失敗することがあるためです。  
 
-## 6. YOLOv2の実行
+## 7. YOLOv2の実行
 次のコマンドでプログラムを実行します。  
 
 ```bash
