@@ -36,7 +36,7 @@ VSCodeの左下のマーク![unnamed](https://github.com/takgto/utokyo-chipathon
 保存したらさっきと同じように、左下の青色矢印からホストに接続するを押し、awsを選びます。
 
 「aws」を選択後、OSの選択が出てきたらLinuxを入力してください。  
-上記の作業でVSCodeでFPGA上のテキストを編集することができます。
+VSCodeでリモート編集を行うことができます。
 
 ## 4. ターミナルを起動する
 タスクバーかスタートメニューから以下のアイコンをクリックします。  
@@ -76,3 +76,17 @@ NOTE: Shell scriptはAFIのロードを最大3回再試行します。これは�
 
 プログラムの処理がすべて完了すると、最後に`The whole process ended in <execution_time> [s]`と表示されます。<execution_time>には実際に計算にかかった時間が表示されます。  
 
+## 8. 結果確認
+VSCodeでエクスプローラーを開きます。  
+`/fpga_yolo/results`ディレクトリに出力ファイルが保存されています。画像ファイルをクリックするとVSCodeで開けます。  
+出力ファイルを保存したい場合は、コンソールからコピーコマンドで自PCに保存してください。  
+```bash
+scp -r ubuntu@aws:~/fpga_yolo/results .
+```
+
+## 9. 結果ファイルの削除
+実験終了後、`results`ディレクトリを削除してください。  
+プログラムを再実行する時、`results`ディレクトリがある状態ではエラーとなります。  
+```bash
+rm -r results
+```
