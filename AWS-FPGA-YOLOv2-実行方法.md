@@ -5,7 +5,7 @@ Vim等、他の方法を使いたい場合は適宜読み替えてください�
 ## 0. VSCodeを準備する
 Visual Studio Code（VSCode）をインストールし、Remote SSHの拡張機能をインストールします。  
 拡張機能のボタンをクリックし、Remoteと入力。表示された Remote-SSH をインストールします。  
-<img width="1366" height="565" alt="Image" src="https://github.com/user-attachments/assets/42ce87d1-a466-41a8-ba07-7e7695a53261" />
+<img width="683" height="282" alt="Image" src="https://github.com/user-attachments/assets/8d370e7d-216f-4f2b-aaf4-15c1d0e4747c" />
 
 すると、左下に><のようなマーク![unnamed](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/7a881419-d21e-43d6-b892-3bbcd89e6129)が表示されます。  
 
