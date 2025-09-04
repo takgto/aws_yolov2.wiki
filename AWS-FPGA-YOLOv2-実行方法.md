@@ -5,7 +5,7 @@ Vim等、他の方法を使いたい場合は適宜読み替えてください�
 ## 0. VSCodeを準備する
 Visual Studio Code（VSCode）をインストールし、Remote SSHの拡張機能をインストールします。  
 インストール方法は以下のサイト等を参考にしてください。このサイトはWindows版のインストールの仕方が書いてありますが、VSCodeはMACやLinuxでも動きますので、他のサイトを参考にしてインストールしてください。  
-https://qiita.com/mmake/items/2cf2131a0ab5bc431215  
+https://qiita.com/mmake/items/2cf2131a0ab5bc431215 (同じウインドウで開きます)  
 拡張機能のボタンをクリックし、Remoteと入力。表示された Remote-SSH をインストールします。  
 <img width="683" height="282" alt="Image" src="https://github.com/user-attachments/assets/8d370e7d-216f-4f2b-aaf4-15c1d0e4747c" />
 
