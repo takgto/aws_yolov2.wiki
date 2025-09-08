@@ -3,6 +3,8 @@ VSCodeを使うと、FPGA上にあるソースコードファイルをリモー�
 Vim等、他の方法を使いたい場合は適宜読み替えてください。  
 演習用のAWSに接続するためのIPアドレスとSSHキー（.ppmファイル）をお渡しいたします。  
 
+このWikiの![image](https://github.com/user-attachments/assets/27906d28-5e13-4fa6-9c61-0bcdd668d80b)
+
 ## 0. VSCodeを準備する
 Visual Studio Code（VSCode）をインストールし、Remote SSHの拡張機能をインストールします。  
 インストール方法は以下のサイト等を参考にしてください。このサイトはWindows版のインストールの仕方が書いてありますが、VSCodeはMACやLinuxでも動きますので、他のサイトを参考にしてインストールしてください。  
