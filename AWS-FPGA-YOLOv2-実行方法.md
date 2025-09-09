@@ -2,7 +2,7 @@ AWS F2インスタンスにSSH接続し、接続しているFPGA上でYOLOv2を�
 VSCodeを使うと、FPGA上にあるソースコードファイルをリモート編集したり、画像ファイルを直接確認できます。  
 Vim等、他の方法を使いたい場合は適宜読み替えてください。  
 演習用のAWSに接続するためのIPアドレスとSSHキー（.ppmファイル）をお渡しいたします。  
-
+e]
 このWikiの![image](https://github.com/user-attachments/assets/27906d28-5e13-4fa6-9c61-0bcdd668d80b)このマークがあるところは押すとコピーできます。  
 
 ## 0. VSCodeを準備する
@@ -10,7 +10,7 @@ Visual Studio Code（VSCode）をインストールし、Remote SSHの拡張機�
 インストール方法は以下のサイト等を参考にしてください。このサイトはWindows版のインストールの仕方が書いてありますが、VSCodeはMACやLinuxでも動きますので、他のサイトを参考にしてインストールしてください。  
 https://qiita.com/mmake/items/2cf2131a0ab5bc431215 (同じウインドウで開きます)  
 インストール後、リモートアクセス機能を追加します。拡張機能のボタンをクリックし、Remoteと入力。表示された Remote-SSH をインストールします。  
-<img width="683" height="282" alt="Image" src="https://github.com/user-attachments/assets/8d370e7d-216f-4f2b-aaf4-15c1d0e4747c" />
+![image](https://github.com/user-attachments/assets/8d370e7d-216f-4f2b-aaf4-15c1d0e4747c)
 
 すると、左下に><のようなマーク![unnamed](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/7a881419-d21e-43d6-b892-3bbcd89e6129)が表示されます。  
 
