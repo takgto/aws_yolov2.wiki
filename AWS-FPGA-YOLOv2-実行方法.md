@@ -66,17 +66,26 @@ cd ~/fpga_yolo
 次のコマンドでAFIのロードとXDMAの設定を行います。なお、あるAFIをロード済みの状態で別のAFIをロードするときは、AFIのアンロードせずに、shell scriptを再実行すれば良いです。  
 
 ```bash
-./scripts/prep_fpga.sh -s
+./scripts/prep_fpga.sh
 ```
 
 AFIのロードとXDMAの設定が正常に完了すると、最下行に “FPGA and XDMA setup complete.” と表示されます。  
 NOTE: Shell scriptはAFIのロードを最大3回再試行します。これは、AFIのロードが失敗することがあるためです。  
 
-## 7. YOLOv2の実行
-次のコマンドでプログラムを実行します。  
+## 7. プログラムのコンパイル
+~/fpga_yoloディレクトリに移動して、プログラムをコンパイルします。  
+以下のコマンドを実行してください。  
 
 ```bash
-./yolov2_singlethread coco
+cd ~/fpga_yolo
+make
+```
+
+## 8. YOLOv2の実行
+次のコマンドでプログラムを実行します。引数は入力画像ディレクトリのパスです。  
+
+```bash
+./yolov2 ~/test_image
 ```
 
 プログラムの処理がすべて完了すると、最後に`The whole process ended in <execution_time> [s]`と表示されます。<execution_time>には実際に計算にかかった時間が表示されます。  
