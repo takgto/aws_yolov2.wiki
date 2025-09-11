@@ -66,7 +66,7 @@ cd ~/fpga_yolo
 次のコマンドでAFIのロードとXDMAの設定を行います。なお、あるAFIをロード済みの状態で別のAFIをロードするときは、AFIのアンロードせずに、shell scriptを再実行すれば良いです。  
 
 ```bash
-./prep_fpga.sh -s
+./scripts/prep_fpga.sh -s
 ```
 
 AFIのロードとXDMAの設定が正常に完了すると、最下行に “FPGA and XDMA setup complete.” と表示されます。  
