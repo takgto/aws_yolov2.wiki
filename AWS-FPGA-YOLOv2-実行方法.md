@@ -55,7 +55,7 @@ ssh aws
 ```
 
 コンソールに以下のような文字が出てきます。  
-
+[images](https://github.com/user-attachments/assets/8c7d7b7b-a6cb-492f-a542-67a66f32eed8)
 
 これで、AWS F2インスタンスにSSH接続できました。  
 
