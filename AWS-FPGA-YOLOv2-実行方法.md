@@ -103,6 +103,7 @@ scp -r ubuntu@aws:~/fpga_yolo/results .
 
 ## 10. 結果ファイルの削除
 実験終了後、`results`ディレクトリを削除してください。  
+F2 instanceのコンソールに以下のコマンドを入力してください。  
 プログラムを再実行する時、`results`ディレクトリがある状態ではエラーとなります。  
 ```bash
 rm -r results
