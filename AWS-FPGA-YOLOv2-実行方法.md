@@ -81,7 +81,6 @@ NOTE: Shell scriptはAFIのロードを最大3回再試行します。これは�
 以下のコマンドを実行してください。  
 
 ```bash
-cd ~/fpga_yolo
 make
 ```
 
