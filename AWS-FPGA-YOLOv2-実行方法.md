@@ -119,3 +119,27 @@ rm -r results
 ```bash
 make clean
 ```
+
+## 12. mAP用推論の実行
+mAP用の画像ファイルディレクトリを引数にして、YOLOv3を実行します。  
+`~/fpga_yolo`ディレクトリで以下のコマンドを実行してください。  
+```bash
+./yolov2 ~/val_images
+```
+完了まで10分程かかります。  
+
+## 13. mAPの計算
+完了後、結果のテキストファイルをmAP下の`detection-results`ディレクトリにコピーします。  
+```bash
+cp results/*.txt ~/mAP/input/detection-results
+```
+
+mAPディレクトリに移動します。  
+```bash
+cd ~/mAP
+```
+
+以下のコマンドを実行し、mAPの計算スクリプトを実行します。  
+```bash
+python3 main.py -na
+```
