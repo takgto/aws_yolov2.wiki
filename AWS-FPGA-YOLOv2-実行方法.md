@@ -141,6 +141,10 @@ python3 main.py -na
 ## 13. 結果ファイルの削除
 実験終了後、必要な場合は`results`ディレクトリをコピーしてください。  
 不要になったら、`results`ディレクトリを削除してください。  
+`fpga_yolo`ディレクトリに移動します。  
+```bash
+cd ~/fpga_yolo
+```
 F2 instanceのコンソールに以下のコマンドを入力してください。  
 ```bash
 rm -r results
