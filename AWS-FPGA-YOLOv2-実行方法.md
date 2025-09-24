@@ -16,8 +16,8 @@ https://qiita.com/mmake/items/2cf2131a0ab5bc431215 (同じウインドウで開�
 すると、左下に><のようなマーク![unnamed](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/7a881419-d21e-43d6-b892-3bbcd89e6129)が表示されます。  
 
 ## 1. SSHキーを保存する
-提供した`agileX-test1.pem`を自PCに保存します。どこでもいいですが、`C:\Users\(ユーザ名)\.ssh\`に置くのがおすすめです。  
-他の場所に保存した場合は`C:\Users\(ユーザ名)\.ssh\agileX-test1.pem`の箇所を自分のファイルパスに読み替えてください。  
+提供した`hackathon_key.pem`を自PCに保存します。どこでもいいですが、`C:\Users\(ユーザ名)\.ssh\`に置くのがおすすめです。  
+他の場所に保存した場合は`C:\Users\(ユーザ名)\.ssh\hackathon_key.pem`の箇所を自分のファイルパスに読み替えてください。  
 
 ## 2. VSCodeを起動する
 タスクバーまたはスタートメニューからVSCode（Visual Studio Code）を立ち上げます。  
@@ -37,7 +37,7 @@ SSH構成ファイルがいくつか出てくるので、1番上のものを選�
     HostName (提供のIPアドレス)
     User ubuntu
     Port 22
-    IdentityFile C:\Users\kurodadlab001\.ssh\agileX-test1.pem
+    IdentityFile C:\Users\kurodadlab001\.ssh\hackathon_key.pem
 ```
 保存したらさっきと同じように、左下の青色矢印からホストに接続するを押し、「aws」を選びます。
 
