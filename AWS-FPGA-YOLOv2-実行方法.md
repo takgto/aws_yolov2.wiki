@@ -18,10 +18,12 @@ https://qiita.com/mmake/items/2cf2131a0ab5bc431215 (同じウインドウで開�
 ## 1. SSHキーを保存する
 提供した`hackathon_key.pem`を自PCに保存します。`C:\Users\(ユーザ名)\.ssh\`に置きます。  
 Windowsであればこれで2.の作業に移って大丈夫です。  
-Mac、Linuxの場合は、パーミッションを変更する必要があります。  
+Mac、Linuxの場合は、パーミッションを変更し、所有者だけが読めるようにする必要があります。  
+以下のコマンドを実行してください。  
 ```bash
-chmod 600 ~/.ssh/my-key.pem
+chmod 600 ~/.ssh/hackathon_key.pem
 ```
+パーミッションが適切でない場合、sshコマンドでエラーが出て接続できません。  
 
 ## 2. VSCodeを起動する
 タスクバーまたはスタートメニューからVSCode（Visual Studio Code）を立ち上げます。  
