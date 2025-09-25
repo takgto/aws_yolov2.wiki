@@ -43,7 +43,7 @@ SSH構成ファイルがいくつか出てくるので、1番上のものを選�
     HostName (提供のIPアドレス)
     User ubuntu
     Port 22
-    IdentityFile C:\Users\kurodadlab001\.ssh\hackathon_key.pem
+    IdentityFile C:\Users\(ユーザ名)\.ssh\hackathon_key.pem
 ```
 保存したらさっきと同じように、左下の青色矢印からホストに接続するを押し、「aws」を選びます。
 
