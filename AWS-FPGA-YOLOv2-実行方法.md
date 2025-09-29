@@ -140,7 +140,11 @@ mAP用の画像ファイルディレクトリを引数にして、YOLOv2を実�
 完了まで10分程かかります。  
 
 ## 12. mAPの計算
-完了後、結果のテキストファイルをmAP下の`detection-results`ディレクトリにコピーします。  
+完了後、まずは`detection-results`ディレクトリのテキストファイルを削除します。  
+```bash
+rm -r ~/mAP/input/detection_results/*.txt
+```
+結果のテキストファイルをmAP下の`detection-results`ディレクトリにコピーします。  
 ```bash
 cp results/*.txt ~/mAP/input/detection-results
 ```
