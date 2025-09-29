@@ -33,17 +33,28 @@ VSCodeの左下のマーク![unnamed](https://github.com/takgto/utokyo-chipathon
 ![image](https://github.com/yutyan0119/utokyo-chipathon2023/assets/78634880/acd1aaa8-7504-4b53-bfc2-11a7925e308b)
 
 ホストに接続する、を押します。  
+1番下のSSHホストを構成する...を押します。  
+SSH構成ファイルがいくつか出てくるので、1番上のものを選択します。  
+
+または、.sshディレクトリ`C:\Users\(ユーザ名)\.ssh\`にある`config`ファイルを直接開いてください。  
 
 ## 3. SSH構成ファイルを編集する
-1番下のSSHホストを構成する...を押します。  
-SSH構成ファイルがいくつか出てくるので、1番上のものを選択します。SSH構成ファイルに以下のように追加します。  
+SSH構成ファイル（`config`ファイル）に以下のように追加します。  
   
 ```bash
- Host aws
+Host aws
     HostName (提供のIPアドレス)
     User ubuntu
     Port 22
     IdentityFile C:\Users\(ユーザ名)\.ssh\hackathon_key.pem
+```
+Macの人は以下のように追加してください。  
+```bash
+Host aws
+    HostName (提供のIPアドレス)
+    User ubuntu
+    Port 22
+    IdentityFile /Users/(ユーザ名)/.ssh/hackathon_key.pem
 ```
 保存したらさっきと同じように、左下の青色矢印からホストに接続するを押し、「aws」を選びます。
 
