@@ -159,6 +159,7 @@ cd ~/mAP
 python3 main.py -na
 ```
 
+以下のような結果が表示されます。  
 ![image](https://github.com/user-attachments/assets/aac72ca2-bab8-4880-8c1b-d8d62bd19258)  
 
 ## 13. 結果ファイルの削除
