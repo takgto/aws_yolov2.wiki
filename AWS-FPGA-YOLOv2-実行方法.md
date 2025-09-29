@@ -159,6 +159,8 @@ cd ~/mAP
 python3 main.py -na
 ```
 
+![image](https://github.com/user-attachments/assets/aac72ca2-bab8-4880-8c1b-d8d62bd19258)  
+
 ## 13. 結果ファイルの削除
 実験終了後、必要な場合は`results`ディレクトリをコピーしてください。  
 不要になったら、`results`ディレクトリを削除してください。  
