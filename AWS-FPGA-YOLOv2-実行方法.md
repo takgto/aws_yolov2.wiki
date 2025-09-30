@@ -115,7 +115,7 @@ make
 VSCodeで、左に並んでいるアイコンの「エクスプローラー」または上のメニューの「ファイル」から「フォルダーを開く」を選んで、F2 instanceのディレクトリを開きます。  
 `/fpga_yolo/results`ディレクトリに出力ファイルが保存されています。画像ファイルをクリックするとVSCodeで開けます。  
 以下のような画像ができているはずです。  
-![Image](https://github.com/user-attachments/assets/d8a3f89d-2c43-48de-a578-67c585f6c687)  
+![Image](https://github.com/user-attachments/assets/72a5c9fb-4892-44da-94d9-8c32a935bb5f)  
 
 
 出力ファイルを保存したい場合は、ターミナルの＋をクリックして新しく自PCのコンソール開き直してから、コピーコマンドで自PCに保存してください。  
