@@ -147,7 +147,7 @@ mAP用の画像ファイルディレクトリを引数にして、YOLOv2を実�
 ## 12. mAPの計算
 完了後、まずは`detection-results`ディレクトリのテキストファイルを削除します。  
 ```bash
-rm -r ~/mAP/input/detection_results/*.txt
+rm -r ~/mAP/input/detection-results/*.txt
 ```
 結果のテキストファイルをmAP下の`detection-results`ディレクトリにコピーします。  
 ```bash
