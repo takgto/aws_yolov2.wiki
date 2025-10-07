@@ -184,3 +184,9 @@ rm -r results
 ```bash
 make clean
 ```
+
+## 15. ソースコードのコピーコマンド
+演習の最後に、提出するソースコードを自PCにコピーするコマンドは以下です。  
+```bash
+scp -r ubuntu@aws:~/fpga_yolo/src/yolov2.cpp .
+```
