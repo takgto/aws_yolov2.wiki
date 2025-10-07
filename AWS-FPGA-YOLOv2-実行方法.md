@@ -16,7 +16,7 @@ https://qiita.com/mmake/items/2cf2131a0ab5bc431215 (同じウインドウで開�
 すると、左下に><のようなマーク![unnamed](https://github.com/takgto/utokyo-chipathon2023/assets/133295016/7a881419-d21e-43d6-b892-3bbcd89e6129)が表示されます。  
 
 ## 1. SSHキーを保存する
-提供した`hackathon_key.pem`を自PCに保存します。`C:\Users\(ユーザ名)\.ssh\`に置きます。  
+**提供した`hackathon_key.pem`を自PCに保存します。`C:\Users\(ユーザ名)\.ssh\`に置きます。**  
 Windowsであればこれで2.の作業に移って大丈夫です。  
 Mac、Linuxの場合は、パーミッションを変更し、所有者だけが読めるようにする必要があります。  
 以下のコマンドを実行してください。  
